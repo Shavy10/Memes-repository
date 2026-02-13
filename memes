@@ -1,0 +1,28 @@
+meme_dict = {
+            "CRINGE": "Qualcosa di eccezionalmente strano o imbarazzante",
+            "LOL": "Una risposta comune a qualcosa di divertente",
+            "SHEESH": "leggera disapprovazione",
+            "CREEPY": "spaventoso, inquietante",
+            "PARA": "preoccuparsi per qualcosa, paranoiarsi"
+            }
+
+valore_di_cringe = meme_dict["CRINGE"]
+valore_di_lol = meme_dict["LOL"]
+valore_di_sheesh = meme_dict["SHEESH"]
+valore_di_creepy = meme_dict["CREEPY"]
+valore_di_para = meme_dict["PARA"]
+
+parola = input("Scrivi una parola che non capisci(usa solo lettere maiuscole!): ")
+if parola in meme_dict.keys():
+    if parola == "CRINGE":
+        print(valore_di_cringe)
+    elif parola == "LOL":
+        print(valore_di_lol)
+    elif parola == "SHEESH":
+        print(valore_di_sheesh)
+    elif parola == "CREEPY":
+        print(valore_di_creepy)
+    elif parola == "PARA":
+        print(valore_di_para)      
+else :
+    print("La parola non è nella lista")
